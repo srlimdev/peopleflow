@@ -35,3 +35,7 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### React + Vite ###
+frontend/node_modules/
+frontend/dist/
