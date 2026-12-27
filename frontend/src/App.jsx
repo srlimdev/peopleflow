@@ -26,7 +26,7 @@ function App() {
 
     return (
         <div>
-            <h1>PeopleFlow</h1>
+            <h1>Codex 연동 테스트</h1>
             <h2>Spring Boot API 연동 테스트</h2>
 
             <button onClick={callApi}>
